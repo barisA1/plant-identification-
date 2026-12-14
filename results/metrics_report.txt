@@ -1,0 +1,97 @@
+========================================================================================
+YAPRAK GÖRÜNTÜLERİNDEN BİTKİ TANIMA SİSTEMİ — GELİŞTİRİLMİŞ KLASİK, DERİN+ML & HİBRİT RAPOR
+========================================================================================
+Toplam Görsel Sayısı         : 755
+Eğitim Seti (%80 Orijinal)   : 604 -> Fotometrik Artırma ile 3020 örnek (+4x)
+Test Seti (%20 Dokunulmamış) : 151 (Düz + Beton/Toprak ikiz değerlendirme)
+Karmaşık Test Dağılımı       : Beton=78, Toprak=73
+Sınıf Sayısı                 : 10 (castor_aralia, chinese_redbud, chinese_tulip_tree, deodar, ginkgo, japanese_maple, oleander, pubescent_bamboo, southern_magnolia, trident_maple)
+Klasik Öznitelik Sayısı      : 81 (Renk: 21, Şekil: 35, Doku: 25)
+Derin Öznitelik Boyutu       : 1280 (MobileNetV2, L2-normalize)
+Önerilen Ana Model           : Hibrit Model (Klasik + Derin) (Ağırlıklar: Klasik=0.45, Derin=0.55)
+Ana Model Düz Test Doğruluğu : %99.34
+Ana Model Beton/Toprak Doğr. : %99.34 (Beton: %98.72 | Toprak: %100.00)
+
+----------------------------------------------------------------------------------------
+1. MODEL KARŞILAŞTIRMASI (Sızıntısız 5-Fold CV | Düz Zemin Test | Beton/Toprak Test)
+----------------------------------------------------------------------------------------
+Model                            | 5-Fold CV        | Düz Test  | Düz F1   | Beton/Topr. | Karm. F1
+--------------------------------------------------------------------------------------------------
+SVM (RBF, Clipped)               | %99.67 ± 0.41    | %98.68    | %98.99   | %96.69      | %97.49  
+Random Forest (300)              | %99.34 ± 0.62    | %98.68    | %98.38   | %97.35      | %97.72  
+Extra Trees (300)                | %99.17 ± 0.52    | %100.00   | %100.00  | %98.01      | %98.54  
+Logistic Regression              | %99.50 ± 0.41    | %98.01    | %98.17   | %96.03      | %96.67  
+Geliştirilmiş Klasik Ensemble    | %99.67 ± 0.41    | %98.68    | %98.99   | %96.69      | %97.49  
+Derin+ML (MobileNetV2)           | %99.17 ± 0.74    | %99.34    | %99.18   | %98.68      | %98.69  
+Hibrit Model (Klasik + Derin)    | %100.00 ± 0.00   | %99.34    | %99.50   | %99.34      | %99.51  
+
+----------------------------------------------------------------------------------------
+2. ABLASYON ANALİZİ (Sızıntısız 5-Fold CV | Düz Zemin Test | Beton/Toprak Test)
+----------------------------------------------------------------------------------------
+Öznitelik / Yöntem Grubu               | 5-Fold CV        | Düz Test  | Beton/Toprak
+--------------------------------------------------------------------------------------
+Sadece Renk (21)                       | %91.06 ± 1.71    | %92.72    | %86.75      
+Sadece Şekil (35)                      | %98.68 ± 0.99    | %99.34    | %97.35      
+Sadece Doku (25)                       | %92.88 ± 2.49    | %92.05    | %92.72      
+Klasik Tam Sistem (81)                 | %99.67 ± 0.41    | %98.68    | %96.69      
+Derin+ML (MobileNetV2, 1280)           | %99.17 ± 0.74    | %99.34    | %98.68      
+Hibrit Model (Klasik + MobileNetV2)    | %100.00 ± 0.00   | %99.34    | %99.34      
+
+----------------------------------------------------------------------------------------
+3. SINIF BAZLI PERFORMANS RAPORU — DÜZ ZEMİN TEST SETİ (Hibrit Model (Klasik + Derin))
+----------------------------------------------------------------------------------------
+                    precision    recall  f1-score   support
+
+     castor_aralia     1.0000    1.0000    1.0000        10
+    chinese_redbud     1.0000    1.0000    1.0000        14
+chinese_tulip_tree     1.0000    1.0000    1.0000        11
+            deodar     1.0000    1.0000    1.0000        20
+            ginkgo     0.9545    1.0000    0.9767        21
+    japanese_maple     1.0000    1.0000    1.0000        20
+          oleander     1.0000    1.0000    1.0000        13
+  pubescent_bamboo     1.0000    1.0000    1.0000        12
+ southern_magnolia     1.0000    0.9474    0.9730        19
+     trident_maple     1.0000    1.0000    1.0000        11
+
+          accuracy                         0.9934       151
+         macro avg     0.9955    0.9947    0.9950       151
+      weighted avg     0.9937    0.9934    0.9934       151
+
+----------------------------------------------------------------------------------------
+4. SINIF BAZLI PERFORMANS RAPORU — BETON/TOPRAK TEST SETİ (Hibrit Model (Klasik + Derin))
+----------------------------------------------------------------------------------------
+                    precision    recall  f1-score   support
+
+     castor_aralia     1.0000    1.0000    1.0000        10
+    chinese_redbud     1.0000    1.0000    1.0000        14
+chinese_tulip_tree     1.0000    1.0000    1.0000        11
+            deodar     0.9524    1.0000    0.9756        20
+            ginkgo     1.0000    0.9524    0.9756        21
+    japanese_maple     1.0000    1.0000    1.0000        20
+          oleander     1.0000    1.0000    1.0000        13
+  pubescent_bamboo     1.0000    1.0000    1.0000        12
+ southern_magnolia     1.0000    1.0000    1.0000        19
+     trident_maple     1.0000    1.0000    1.0000        11
+
+          accuracy                         0.9934       151
+         macro avg     0.9952    0.9952    0.9951       151
+      weighted avg     0.9937    0.9934    0.9934       151
+
+----------------------------------------------------------------------------------------
+5. RANDOM FOREST EN ÖNEMLİ İLK 15 GELİŞTİRİLMİŞ KLASİK ÖZNİTELİK
+----------------------------------------------------------------------------------------
+   1. shape_hu_1                     : 0.0679
+   2. shape_radial_std               : 0.0641
+   3. shape_fd_8                     : 0.0622
+   4. shape_defect_depth_sum         : 0.0605
+   5. shape_aspect_ratio             : 0.0591
+   6. shape_hu_0                     : 0.0572
+   7. shape_circularity              : 0.0570
+   8. shape_solidity                 : 0.0518
+   9. shape_radial_min_max_ratio     : 0.0451
+  10. shape_radial_peaks             : 0.0383
+  11. shape_extent                   : 0.0357
+  12. shape_defect_mean_depth        : 0.0317
+  13. shape_radial_skew              : 0.0285
+  14. shape_defect_max_depth         : 0.0247
+  15. shape_hu_3                     : 0.0223

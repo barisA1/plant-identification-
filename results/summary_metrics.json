@@ -1,0 +1,300 @@
+{
+  "total_samples": 755,
+  "train_samples_orig": 604,
+  "train_samples_augmented": 3020,
+  "test_samples": 151,
+  "concrete_samples": 78,
+  "soil_samples": 73,
+  "concrete_acc": 0.9871794871794872,
+  "soil_acc": 1.0,
+  "best_model": "Hibrit Model (Klasik + Derin)",
+  "hybrid_weights": {
+    "classical": 0.45,
+    "deep": 0.55
+  },
+  "classes": [
+    "castor_aralia",
+    "chinese_redbud",
+    "chinese_tulip_tree",
+    "deodar",
+    "ginkgo",
+    "japanese_maple",
+    "oleander",
+    "pubescent_bamboo",
+    "southern_magnolia",
+    "trident_maple"
+  ],
+  "n_classical_features": 81,
+  "deep_enabled": true,
+  "model_results": [
+    {
+      "model": "SVM (RBF, Clipped)",
+      "cv_mean": 0.99668044077135,
+      "cv_std": 0.004065671472668924,
+      "plain_test_acc": 0.9867549668874173,
+      "plain_macro_f1": 0.98989898989899,
+      "complex_test_acc": 0.9668874172185431,
+      "complex_macro_f1": 0.9749498746867168
+    },
+    {
+      "model": "Random Forest (300)",
+      "cv_mean": 0.993374655647383,
+      "cv_std": 0.0061882991713911725,
+      "plain_test_acc": 0.9867549668874173,
+      "plain_macro_f1": 0.9837898193760264,
+      "complex_test_acc": 0.9735099337748344,
+      "complex_macro_f1": 0.9772439024390245
+    },
+    {
+      "model": "Extra Trees (300)",
+      "cv_mean": 0.9917217630853994,
+      "cv_std": 0.005226977818820541,
+      "plain_test_acc": 1.0,
+      "plain_macro_f1": 1.0,
+      "complex_test_acc": 0.9801324503311258,
+      "complex_macro_f1": 0.9853658536585366
+    },
+    {
+      "model": "Logistic Regression",
+      "cv_mean": 0.9950275482093665,
+      "cv_std": 0.00406006776954723,
+      "plain_test_acc": 0.9801324503311258,
+      "plain_macro_f1": 0.9816888092750162,
+      "complex_test_acc": 0.9602649006622517,
+      "complex_macro_f1": 0.9667188773538647
+    },
+    {
+      "model": "Geliştirilmiş Klasik Ensemble",
+      "cv_mean": 0.99668044077135,
+      "cv_std": 0.004065671472668924,
+      "plain_test_acc": 0.9867549668874173,
+      "plain_macro_f1": 0.98989898989899,
+      "complex_test_acc": 0.9668874172185431,
+      "complex_macro_f1": 0.9749498746867168
+    },
+    {
+      "model": "Derin+ML (MobileNetV2)",
+      "cv_mean": 0.9917079889807162,
+      "cv_std": 0.007422900669424287,
+      "plain_test_acc": 0.9933774834437086,
+      "plain_macro_f1": 0.9917898193760262,
+      "complex_test_acc": 0.9867549668874173,
+      "complex_macro_f1": 0.9869117705955386
+    },
+    {
+      "model": "Hibrit Model (Klasik + Derin)",
+      "cv_mean": 1.0,
+      "cv_std": 0.0,
+      "plain_test_acc": 0.9933774834437086,
+      "plain_macro_f1": 0.9949717159019486,
+      "complex_test_acc": 0.9933774834437086,
+      "complex_macro_f1": 0.9951219512195122
+    }
+  ],
+  "ablation_results": [
+    {
+      "report_label": "Sadece Renk (21)",
+      "num_features": 21,
+      "cv_mean": 0.9105647382920111,
+      "cv_std": 0.017052074569443354,
+      "plain_test_acc": 0.9271523178807947,
+      "plain_macro_f1": 0.9328460928234913,
+      "complex_test_acc": 0.8675496688741722,
+      "complex_macro_f1": 0.8836147809460024
+    },
+    {
+      "report_label": "Sadece Şekil (35)",
+      "num_features": 35,
+      "cv_mean": 0.9867630853994491,
+      "cv_std": 0.0099105042144856,
+      "plain_test_acc": 0.9933774834437086,
+      "plain_macro_f1": 0.992,
+      "complex_test_acc": 0.9735099337748344,
+      "complex_macro_f1": 0.9772439024390245
+    },
+    {
+      "report_label": "Sadece Doku (25)",
+      "num_features": 25,
+      "cv_mean": 0.9287878787878789,
+      "cv_std": 0.024914001086918776,
+      "plain_test_acc": 0.9205298013245033,
+      "plain_macro_f1": 0.914442996912264,
+      "complex_test_acc": 0.9271523178807947,
+      "complex_macro_f1": 0.9324959590781091
+    },
+    {
+      "report_label": "Klasik Tam Sistem (81)",
+      "num_features": 81,
+      "cv_mean": 0.99668044077135,
+      "cv_std": 0.004065671472668924,
+      "plain_test_acc": 0.9867549668874173,
+      "plain_macro_f1": 0.98989898989899,
+      "complex_test_acc": 0.9668874172185431,
+      "complex_macro_f1": 0.9749498746867168
+    },
+    {
+      "report_label": "Derin+ML (MobileNetV2, 1280)",
+      "num_features": 1280,
+      "cv_mean": 0.9917079889807162,
+      "cv_std": 0.007422900669424287,
+      "plain_test_acc": 0.9933774834437086,
+      "plain_macro_f1": 0.9917898193760262,
+      "complex_test_acc": 0.9867549668874173,
+      "complex_macro_f1": 0.9869117705955386
+    },
+    {
+      "report_label": "Hibrit Model (Klasik + MobileNetV2)",
+      "num_features": 1361,
+      "cv_mean": 1.0,
+      "cv_std": 0.0,
+      "plain_test_acc": 0.9933774834437086,
+      "plain_macro_f1": 0.9949717159019486,
+      "complex_test_acc": 0.9933774834437086,
+      "complex_macro_f1": 0.9951219512195122
+    }
+  ],
+  "per_class_stats": [
+    {
+      "class": "castor_aralia",
+      "support": 10,
+      "correct": 10,
+      "complex_acc": 1.0,
+      "plain_f1": 1.0,
+      "complex_f1": 1.0
+    },
+    {
+      "class": "chinese_redbud",
+      "support": 14,
+      "correct": 14,
+      "complex_acc": 1.0,
+      "plain_f1": 1.0,
+      "complex_f1": 1.0
+    },
+    {
+      "class": "chinese_tulip_tree",
+      "support": 11,
+      "correct": 11,
+      "complex_acc": 1.0,
+      "plain_f1": 1.0,
+      "complex_f1": 1.0
+    },
+    {
+      "class": "deodar",
+      "support": 20,
+      "correct": 20,
+      "complex_acc": 1.0,
+      "plain_f1": 1.0,
+      "complex_f1": 0.975609756097561
+    },
+    {
+      "class": "ginkgo",
+      "support": 21,
+      "correct": 20,
+      "complex_acc": 0.9523809523809523,
+      "plain_f1": 0.9767441860465116,
+      "complex_f1": 0.975609756097561
+    },
+    {
+      "class": "japanese_maple",
+      "support": 20,
+      "correct": 20,
+      "complex_acc": 1.0,
+      "plain_f1": 1.0,
+      "complex_f1": 1.0
+    },
+    {
+      "class": "oleander",
+      "support": 13,
+      "correct": 13,
+      "complex_acc": 1.0,
+      "plain_f1": 1.0,
+      "complex_f1": 1.0
+    },
+    {
+      "class": "pubescent_bamboo",
+      "support": 12,
+      "correct": 12,
+      "complex_acc": 1.0,
+      "plain_f1": 1.0,
+      "complex_f1": 1.0
+    },
+    {
+      "class": "southern_magnolia",
+      "support": 19,
+      "correct": 19,
+      "complex_acc": 1.0,
+      "plain_f1": 0.972972972972973,
+      "complex_f1": 1.0
+    },
+    {
+      "class": "trident_maple",
+      "support": 11,
+      "correct": 11,
+      "complex_acc": 1.0,
+      "plain_f1": 1.0,
+      "complex_f1": 1.0
+    }
+  ],
+  "top_15_features": [
+    {
+      "feature": "shape_hu_1",
+      "importance": 0.06791384807017158
+    },
+    {
+      "feature": "shape_radial_std",
+      "importance": 0.06407585957842876
+    },
+    {
+      "feature": "shape_fd_8",
+      "importance": 0.06215024656155589
+    },
+    {
+      "feature": "shape_defect_depth_sum",
+      "importance": 0.06048032716898227
+    },
+    {
+      "feature": "shape_aspect_ratio",
+      "importance": 0.05911773574419472
+    },
+    {
+      "feature": "shape_hu_0",
+      "importance": 0.05718300266744572
+    },
+    {
+      "feature": "shape_circularity",
+      "importance": 0.05703579684864456
+    },
+    {
+      "feature": "shape_solidity",
+      "importance": 0.0517748437325468
+    },
+    {
+      "feature": "shape_radial_min_max_ratio",
+      "importance": 0.04514515033123376
+    },
+    {
+      "feature": "shape_radial_peaks",
+      "importance": 0.03826670406106281
+    },
+    {
+      "feature": "shape_extent",
+      "importance": 0.03567119097140795
+    },
+    {
+      "feature": "shape_defect_mean_depth",
+      "importance": 0.03168825457163407
+    },
+    {
+      "feature": "shape_radial_skew",
+      "importance": 0.02848030620300578
+    },
+    {
+      "feature": "shape_defect_max_depth",
+      "importance": 0.024674734541567347
+    },
+    {
+      "feature": "shape_hu_3",
+      "importance": 0.022322338224733083
+    }
+  ]
+}

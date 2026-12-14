@@ -1,0 +1,606 @@
+[
+  {
+    "filename": "pubescent_bamboo/pubescent_bamboo_1024.jpg",
+    "true_label": "pubescent_bamboo"
+  },
+  {
+    "filename": "chinese_tulip_tree/chinese_tulip_tree_3562.jpg",
+    "true_label": "chinese_tulip_tree"
+  },
+  {
+    "filename": "japanese_maple/leafsnap_field_1249316680_0004.jpg",
+    "true_label": "japanese_maple"
+  },
+  {
+    "filename": "deodar/deodar_2398.jpg",
+    "true_label": "deodar"
+  },
+  {
+    "filename": "deodar/deodar_2418.jpg",
+    "true_label": "deodar"
+  },
+  {
+    "filename": "southern_magnolia/leafsnap_field_1252647298_0001.jpg",
+    "true_label": "southern_magnolia"
+  },
+  {
+    "filename": "castor_aralia/castor_aralia_1393.jpg",
+    "true_label": "castor_aralia"
+  },
+  {
+    "filename": "southern_magnolia/southern_magnolia_3393.jpg",
+    "true_label": "southern_magnolia"
+  },
+  {
+    "filename": "japanese_maple/leafsnap_lab_wb1128-02-1.jpg",
+    "true_label": "japanese_maple"
+  },
+  {
+    "filename": "trident_maple/trident_maple_3309.jpg",
+    "true_label": "trident_maple"
+  },
+  {
+    "filename": "southern_magnolia/southern_magnolia_3417.jpg",
+    "true_label": "southern_magnolia"
+  },
+  {
+    "filename": "castor_aralia/castor_aralia_1406.jpg",
+    "true_label": "castor_aralia"
+  },
+  {
+    "filename": "southern_magnolia/leafsnap_lab_wb1459-09-1.jpg",
+    "true_label": "southern_magnolia"
+  },
+  {
+    "filename": "japanese_maple/leafsnap_field_1249061360_0001.jpg",
+    "true_label": "japanese_maple"
+  },
+  {
+    "filename": "ginkgo/ginkgo_2448.jpg",
+    "true_label": "ginkgo"
+  },
+  {
+    "filename": "deodar/deodar_2416.jpg",
+    "true_label": "deodar"
+  },
+  {
+    "filename": "japanese_maple/leafsnap_field_1249316680_0001.jpg",
+    "true_label": "japanese_maple"
+  },
+  {
+    "filename": "oleander/oleander_2602.jpg",
+    "true_label": "oleander"
+  },
+  {
+    "filename": "ginkgo/leafsnap_lab_wb1449-04-1.jpg",
+    "true_label": "ginkgo"
+  },
+  {
+    "filename": "oleander/oleander_2570.jpg",
+    "true_label": "oleander"
+  },
+  {
+    "filename": "japanese_maple/leafsnap_lab_wb1128-07-1.jpg",
+    "true_label": "japanese_maple"
+  },
+  {
+    "filename": "japanese_maple/japanese_maple_1275.jpg",
+    "true_label": "japanese_maple"
+  },
+  {
+    "filename": "oleander/oleander_2548.jpg",
+    "true_label": "oleander"
+  },
+  {
+    "filename": "chinese_redbud/chinese_redbud_1130.jpg",
+    "true_label": "chinese_redbud"
+  },
+  {
+    "filename": "ginkgo/leafsnap_lab_wb1450-08-1.jpg",
+    "true_label": "ginkgo"
+  },
+  {
+    "filename": "southern_magnolia/leafsnap_lab_wb1457-03-1.jpg",
+    "true_label": "southern_magnolia"
+  },
+  {
+    "filename": "pubescent_bamboo/pubescent_bamboo_1039.jpg",
+    "true_label": "pubescent_bamboo"
+  },
+  {
+    "filename": "deodar/deodar_2355.jpg",
+    "true_label": "deodar"
+  },
+  {
+    "filename": "southern_magnolia/leafsnap_field_1259118878_0094.jpg",
+    "true_label": "southern_magnolia"
+  },
+  {
+    "filename": "deodar/leafsnap_field_13001277202399.jpg",
+    "true_label": "deodar"
+  },
+  {
+    "filename": "deodar/deodar_2390.jpg",
+    "true_label": "deodar"
+  },
+  {
+    "filename": "chinese_tulip_tree/chinese_tulip_tree_3515.jpg",
+    "true_label": "chinese_tulip_tree"
+  },
+  {
+    "filename": "chinese_tulip_tree/chinese_tulip_tree_3524.jpg",
+    "true_label": "chinese_tulip_tree"
+  },
+  {
+    "filename": "castor_aralia/castor_aralia_1408.jpg",
+    "true_label": "castor_aralia"
+  },
+  {
+    "filename": "ginkgo/ginkgo_2456.jpg",
+    "true_label": "ginkgo"
+  },
+  {
+    "filename": "southern_magnolia/southern_magnolia_3397.jpg",
+    "true_label": "southern_magnolia"
+  },
+  {
+    "filename": "ginkgo/ginkgo_2477.jpg",
+    "true_label": "ginkgo"
+  },
+  {
+    "filename": "chinese_redbud/chinese_redbud_1193.jpg",
+    "true_label": "chinese_redbud"
+  },
+  {
+    "filename": "japanese_maple/leafsnap_field_1259110850_0024.jpg",
+    "true_label": "japanese_maple"
+  },
+  {
+    "filename": "chinese_redbud/chinese_redbud_1182.jpg",
+    "true_label": "chinese_redbud"
+  },
+  {
+    "filename": "trident_maple/trident_maple_3314.jpg",
+    "true_label": "trident_maple"
+  },
+  {
+    "filename": "castor_aralia/castor_aralia_1437.jpg",
+    "true_label": "castor_aralia"
+  },
+  {
+    "filename": "trident_maple/trident_maple_3310.jpg",
+    "true_label": "trident_maple"
+  },
+  {
+    "filename": "ginkgo/ginkgo_2484.jpg",
+    "true_label": "ginkgo"
+  },
+  {
+    "filename": "trident_maple/trident_maple_3316.jpg",
+    "true_label": "trident_maple"
+  },
+  {
+    "filename": "southern_magnolia/southern_magnolia_3446.jpg",
+    "true_label": "southern_magnolia"
+  },
+  {
+    "filename": "japanese_maple/japanese_maple_1281.jpg",
+    "true_label": "japanese_maple"
+  },
+  {
+    "filename": "southern_magnolia/southern_magnolia_3401.jpg",
+    "true_label": "southern_magnolia"
+  },
+  {
+    "filename": "southern_magnolia/leafsnap_lab_wb1459-07-1.jpg",
+    "true_label": "southern_magnolia"
+  },
+  {
+    "filename": "deodar/deodar_2358.jpg",
+    "true_label": "deodar"
+  },
+  {
+    "filename": "pubescent_bamboo/pubescent_bamboo_1049.jpg",
+    "true_label": "pubescent_bamboo"
+  },
+  {
+    "filename": "chinese_tulip_tree/chinese_tulip_tree_3511.jpg",
+    "true_label": "chinese_tulip_tree"
+  },
+  {
+    "filename": "deodar/deodar_2370.jpg",
+    "true_label": "deodar"
+  },
+  {
+    "filename": "oleander/oleander_2578.jpg",
+    "true_label": "oleander"
+  },
+  {
+    "filename": "ginkgo/leafsnap_field_1258480473_0005.jpg",
+    "true_label": "ginkgo"
+  },
+  {
+    "filename": "chinese_redbud/chinese_redbud_1175.jpg",
+    "true_label": "chinese_redbud"
+  },
+  {
+    "filename": "chinese_tulip_tree/chinese_tulip_tree_3557.jpg",
+    "true_label": "chinese_tulip_tree"
+  },
+  {
+    "filename": "japanese_maple/japanese_maple_1312.jpg",
+    "true_label": "japanese_maple"
+  },
+  {
+    "filename": "pubescent_bamboo/pubescent_bamboo_1012.jpg",
+    "true_label": "pubescent_bamboo"
+  },
+  {
+    "filename": "ginkgo/leafsnap_lab_wb1448-03-1.jpg",
+    "true_label": "ginkgo"
+  },
+  {
+    "filename": "southern_magnolia/leafsnap_field_1252647298_0002.jpg",
+    "true_label": "southern_magnolia"
+  },
+  {
+    "filename": "ginkgo/ginkgo_2441.jpg",
+    "true_label": "ginkgo"
+  },
+  {
+    "filename": "chinese_redbud/chinese_redbud_1157.jpg",
+    "true_label": "chinese_redbud"
+  },
+  {
+    "filename": "pubescent_bamboo/pubescent_bamboo_1018.jpg",
+    "true_label": "pubescent_bamboo"
+  },
+  {
+    "filename": "pubescent_bamboo/pubescent_bamboo_1036.jpg",
+    "true_label": "pubescent_bamboo"
+  },
+  {
+    "filename": "japanese_maple/japanese_maple_1299.jpg",
+    "true_label": "japanese_maple"
+  },
+  {
+    "filename": "deodar/deodar_2383.jpg",
+    "true_label": "deodar"
+  },
+  {
+    "filename": "castor_aralia/castor_aralia_1414.jpg",
+    "true_label": "castor_aralia"
+  },
+  {
+    "filename": "ginkgo/ginkgo_2447.jpg",
+    "true_label": "ginkgo"
+  },
+  {
+    "filename": "chinese_redbud/chinese_redbud_1126.jpg",
+    "true_label": "chinese_redbud"
+  },
+  {
+    "filename": "castor_aralia/castor_aralia_1428.jpg",
+    "true_label": "castor_aralia"
+  },
+  {
+    "filename": "southern_magnolia/leafsnap_field_1249580214_0004.jpg",
+    "true_label": "southern_magnolia"
+  },
+  {
+    "filename": "chinese_redbud/chinese_redbud_1124.jpg",
+    "true_label": "chinese_redbud"
+  },
+  {
+    "filename": "oleander/oleander_2591.jpg",
+    "true_label": "oleander"
+  },
+  {
+    "filename": "ginkgo/ginkgo_2461.jpg",
+    "true_label": "ginkgo"
+  },
+  {
+    "filename": "chinese_redbud/chinese_redbud_1172.jpg",
+    "true_label": "chinese_redbud"
+  },
+  {
+    "filename": "castor_aralia/castor_aralia_1424.jpg",
+    "true_label": "castor_aralia"
+  },
+  {
+    "filename": "chinese_tulip_tree/chinese_tulip_tree_3547.jpg",
+    "true_label": "chinese_tulip_tree"
+  },
+  {
+    "filename": "oleander/oleander_2611.jpg",
+    "true_label": "oleander"
+  },
+  {
+    "filename": "japanese_maple/japanese_maple_1283.jpg",
+    "true_label": "japanese_maple"
+  },
+  {
+    "filename": "trident_maple/trident_maple_3290.jpg",
+    "true_label": "trident_maple"
+  },
+  {
+    "filename": "oleander/oleander_2547.jpg",
+    "true_label": "oleander"
+  },
+  {
+    "filename": "chinese_redbud/chinese_redbud_1162.jpg",
+    "true_label": "chinese_redbud"
+  },
+  {
+    "filename": "southern_magnolia/southern_magnolia_3409.jpg",
+    "true_label": "southern_magnolia"
+  },
+  {
+    "filename": "japanese_maple/leafsnap_lab_wb1127-10-1.jpg",
+    "true_label": "japanese_maple"
+  },
+  {
+    "filename": "southern_magnolia/southern_magnolia_3416.jpg",
+    "true_label": "southern_magnolia"
+  },
+  {
+    "filename": "ginkgo/ginkgo_2459.jpg",
+    "true_label": "ginkgo"
+  },
+  {
+    "filename": "ginkgo/leafsnap_lab_wb1448-05-1.jpg",
+    "true_label": "ginkgo"
+  },
+  {
+    "filename": "japanese_maple/japanese_maple_1303.jpg",
+    "true_label": "japanese_maple"
+  },
+  {
+    "filename": "japanese_maple/japanese_maple_1282.jpg",
+    "true_label": "japanese_maple"
+  },
+  {
+    "filename": "southern_magnolia/southern_magnolia_3391.jpg",
+    "true_label": "southern_magnolia"
+  },
+  {
+    "filename": "chinese_redbud/chinese_redbud_1166.jpg",
+    "true_label": "chinese_redbud"
+  },
+  {
+    "filename": "castor_aralia/castor_aralia_1400.jpg",
+    "true_label": "castor_aralia"
+  },
+  {
+    "filename": "japanese_maple/leafsnap_field_1249316680_0002.jpg",
+    "true_label": "japanese_maple"
+  },
+  {
+    "filename": "japanese_maple/leafsnap_lab_wb1128-01-1.jpg",
+    "true_label": "japanese_maple"
+  },
+  {
+    "filename": "japanese_maple/japanese_maple_1292.jpg",
+    "true_label": "japanese_maple"
+  },
+  {
+    "filename": "ginkgo/ginkgo_2458.jpg",
+    "true_label": "ginkgo"
+  },
+  {
+    "filename": "pubescent_bamboo/pubescent_bamboo_1013.jpg",
+    "true_label": "pubescent_bamboo"
+  },
+  {
+    "filename": "deodar/deodar_2397.jpg",
+    "true_label": "deodar"
+  },
+  {
+    "filename": "southern_magnolia/southern_magnolia_3425.jpg",
+    "true_label": "southern_magnolia"
+  },
+  {
+    "filename": "ginkgo/leafsnap_field_1258480473_0008.jpg",
+    "true_label": "ginkgo"
+  },
+  {
+    "filename": "ginkgo/leafsnap_field_1258480473_0016.jpg",
+    "true_label": "ginkgo"
+  },
+  {
+    "filename": "southern_magnolia/leafsnap_lab_wb1458-03-1.jpg",
+    "true_label": "southern_magnolia"
+  },
+  {
+    "filename": "southern_magnolia/leafsnap_lab_wb1458-05-1.jpg",
+    "true_label": "southern_magnolia"
+  },
+  {
+    "filename": "deodar/deodar_2408.jpg",
+    "true_label": "deodar"
+  },
+  {
+    "filename": "ginkgo/ginkgo_2464.jpg",
+    "true_label": "ginkgo"
+  },
+  {
+    "filename": "trident_maple/trident_maple_3298.jpg",
+    "true_label": "trident_maple"
+  },
+  {
+    "filename": "pubescent_bamboo/pubescent_bamboo_1032.jpg",
+    "true_label": "pubescent_bamboo"
+  },
+  {
+    "filename": "chinese_redbud/chinese_redbud_1169.jpg",
+    "true_label": "chinese_redbud"
+  },
+  {
+    "filename": "chinese_redbud/chinese_redbud_1128.jpg",
+    "true_label": "chinese_redbud"
+  },
+  {
+    "filename": "southern_magnolia/leafsnap_field_1252647298_0003.jpg",
+    "true_label": "southern_magnolia"
+  },
+  {
+    "filename": "oleander/oleander_2550.jpg",
+    "true_label": "oleander"
+  },
+  {
+    "filename": "japanese_maple/japanese_maple_1287.jpg",
+    "true_label": "japanese_maple"
+  },
+  {
+    "filename": "trident_maple/trident_maple_3317.jpg",
+    "true_label": "trident_maple"
+  },
+  {
+    "filename": "deodar/leafsnap_field_13001277200138.jpg",
+    "true_label": "deodar"
+  },
+  {
+    "filename": "oleander/oleander_2604.jpg",
+    "true_label": "oleander"
+  },
+  {
+    "filename": "oleander/oleander_2562.jpg",
+    "true_label": "oleander"
+  },
+  {
+    "filename": "pubescent_bamboo/pubescent_bamboo_1055.jpg",
+    "true_label": "pubescent_bamboo"
+  },
+  {
+    "filename": "castor_aralia/castor_aralia_1404.jpg",
+    "true_label": "castor_aralia"
+  },
+  {
+    "filename": "chinese_tulip_tree/chinese_tulip_tree_3545.jpg",
+    "true_label": "chinese_tulip_tree"
+  },
+  {
+    "filename": "trident_maple/trident_maple_3328.jpg",
+    "true_label": "trident_maple"
+  },
+  {
+    "filename": "chinese_tulip_tree/chinese_tulip_tree_3558.jpg",
+    "true_label": "chinese_tulip_tree"
+  },
+  {
+    "filename": "deodar/deodar_2378.jpg",
+    "true_label": "deodar"
+  },
+  {
+    "filename": "oleander/oleander_2551.jpg",
+    "true_label": "oleander"
+  },
+  {
+    "filename": "deodar/deodar_2405.jpg",
+    "true_label": "deodar"
+  },
+  {
+    "filename": "ginkgo/leafsnap_lab_wb1448-01-1.jpg",
+    "true_label": "ginkgo"
+  },
+  {
+    "filename": "japanese_maple/leafsnap_field_13001152969555.jpg",
+    "true_label": "japanese_maple"
+  },
+  {
+    "filename": "castor_aralia/castor_aralia_1396.jpg",
+    "true_label": "castor_aralia"
+  },
+  {
+    "filename": "chinese_redbud/chinese_redbud_1158.jpg",
+    "true_label": "chinese_redbud"
+  },
+  {
+    "filename": "trident_maple/trident_maple_3294.jpg",
+    "true_label": "trident_maple"
+  },
+  {
+    "filename": "ginkgo/leafsnap_field_1258480473_0013.jpg",
+    "true_label": "ginkgo"
+  },
+  {
+    "filename": "oleander/oleander_2565.jpg",
+    "true_label": "oleander"
+  },
+  {
+    "filename": "japanese_maple/japanese_maple_1318.jpg",
+    "true_label": "japanese_maple"
+  },
+  {
+    "filename": "trident_maple/trident_maple_3308.jpg",
+    "true_label": "trident_maple"
+  },
+  {
+    "filename": "chinese_tulip_tree/chinese_tulip_tree_3563.jpg",
+    "true_label": "chinese_tulip_tree"
+  },
+  {
+    "filename": "ginkgo/leafsnap_lab_wb1448-08-1.jpg",
+    "true_label": "ginkgo"
+  },
+  {
+    "filename": "ginkgo/leafsnap_lab_wb1448-10-1.jpg",
+    "true_label": "ginkgo"
+  },
+  {
+    "filename": "pubescent_bamboo/pubescent_bamboo_1057.jpg",
+    "true_label": "pubescent_bamboo"
+  },
+  {
+    "filename": "deodar/deodar_2423.jpg",
+    "true_label": "deodar"
+  },
+  {
+    "filename": "oleander/oleander_2601.jpg",
+    "true_label": "oleander"
+  },
+  {
+    "filename": "deodar/deodar_2349.jpg",
+    "true_label": "deodar"
+  },
+  {
+    "filename": "deodar/deodar_2404.jpg",
+    "true_label": "deodar"
+  },
+  {
+    "filename": "pubescent_bamboo/pubescent_bamboo_1037.jpg",
+    "true_label": "pubescent_bamboo"
+  },
+  {
+    "filename": "trident_maple/trident_maple_3301.jpg",
+    "true_label": "trident_maple"
+  },
+  {
+    "filename": "deodar/leafsnap_field_13001277207644.jpg",
+    "true_label": "deodar"
+  },
+  {
+    "filename": "chinese_redbud/chinese_redbud_1176.jpg",
+    "true_label": "chinese_redbud"
+  },
+  {
+    "filename": "chinese_tulip_tree/chinese_tulip_tree_3513.jpg",
+    "true_label": "chinese_tulip_tree"
+  },
+  {
+    "filename": "chinese_tulip_tree/chinese_tulip_tree_3536.jpg",
+    "true_label": "chinese_tulip_tree"
+  },
+  {
+    "filename": "pubescent_bamboo/pubescent_bamboo_1023.jpg",
+    "true_label": "pubescent_bamboo"
+  },
+  {
+    "filename": "deodar/deodar_2385.jpg",
+    "true_label": "deodar"
+  },
+  {
+    "filename": "deodar/deodar_2373.jpg",
+    "true_label": "deodar"
+  }
+]

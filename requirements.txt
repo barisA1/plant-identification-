@@ -1,0 +1,12 @@
+opencv-python
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+matplotlib
+seaborn
+joblib
+kagglehub
+torch
+torchvision
